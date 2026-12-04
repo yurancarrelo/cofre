@@ -1,0 +1,14 @@
+# Exemplo de configuração do cofre.
+# Copiar para ~/.config/cofre/cofre.conf e ajustar.
+
+# Onde ficam os instantâneos (idealmente outro disco).
+DESTINO=/mnt/disco-externo/cofre
+
+# Pastas a guardar: uma linha ORIGEM por pasta, com caminho absoluto.
+ORIGEM=/home/utilizador/Documentos
+ORIGEM=/home/utilizador/Projetos
+
+# Rotação: quantos instantâneos manter.
+MANTER_DIARIOS=7
+MANTER_SEMANAIS=4
+MANTER_MENSAIS=6
